@@ -1,0 +1,11 @@
+.main {
+  padding: 10px;
+  border-radius: 6px;
+  background-color: lightskyblue;
+  box-shadow: 0 0 9px rgb(150, 180, 200);
+  transition: box-shadow 0.2s;
+
+  &:hover {
+    box-shadow: 0 0 22px rgb(150, 180, 200);
+  }
+}
